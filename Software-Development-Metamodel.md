@@ -10,7 +10,7 @@ The Software Development Metamodel contains the concepts required to represent t
 * **Delivery Interval**: The interval between two consecutive Deliveries.
 * **Worker**: A team member who executes Tasks during an Iteration. A Worker could have a Role associated.
 * **Artifact**: Software products produced and consumed by Tasks. It could be a requirement specification, source code, test cases, management reports, etc. An Artifact could be associated with an Artifact Definition, in this case, the Artifact is an instantiation of an Artifact Definition.
-* **Task Definition**: The specification of a Task. Some notations such as BPMN [31] and CMMN [32] use the term Activity.
+* **Task Definition**: The specification of a Task. Some notations such as BPMN and CMMN use the term Activity.
 * **Artifact Definition**: The specification of an Artifact.
 * **Role**: Defines the responsibilities in the software process.
 
