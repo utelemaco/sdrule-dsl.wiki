@@ -18,7 +18,7 @@ Table below shows target values and the corresponding behavior.
 
 | Target            | Rule behavior                                                                    | Implicit variable |
 |-------------------|----------------------------------------------------------------------------------|-------------------|
-| Project           | Applied to the only Project in Project the model (Project is a,singleton entity) | $project          |
+| Project           | Applied to the only Project in Project the model (Project is a, singleton entity) | $project          |
 | Iteration         | Applied to every Iteration in the Project                                        | $iteration        |
 | Case              | Applied to every Case in the Project                                             | $case             |
 | Task              | Applied to every Task in the Project                                             | $task             |
